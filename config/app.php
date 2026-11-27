@@ -11,5 +11,5 @@ return [
         'Montez Cruz Demian',
         'Ortega Pacheco Tania Suemy',
     ],
-    'github_url'  => 'https://github.com/TU-USUARIO/hospital-php',
+    'github_url'  => 'https://github.com/arizmendiluis926-sys/Hospital_Ed_u3.git',
 ];
