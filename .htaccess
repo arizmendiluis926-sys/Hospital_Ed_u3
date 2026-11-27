@@ -1,0 +1,5 @@
+# Front Controller: toda petición que no sea un archivo/carpeta real va a index.php
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
