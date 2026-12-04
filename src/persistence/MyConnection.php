@@ -1,5 +1,4 @@
 <?php
-/* Conexión a MariaDB con PDO (patrón Singleton). Solo consultas preparadas. */
 class MyConnection {
     private ?PDO $pdo = null;
     private array $config;
@@ -38,7 +37,6 @@ class MyConnection {
         return $this->pdo;
     }
 
-    /** SELECT */
     public function query(string $sql, array $params = []): array {
         try {
             $stmt = $this->connect()->prepare($sql);
@@ -50,7 +48,6 @@ class MyConnection {
         }
     }
 
-    /** INSERT / UPDATE / DELETE: devuelve filas afectadas */
     public function execute(string $sql, array $params = []): int {
         try {
             $stmt = $this->connect()->prepare($sql);

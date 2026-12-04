@@ -1,40 +1,30 @@
 <?php
-/* ==========================================================================
-   FRONT CONTROLLER (patrón): recibe TODAS las peticiones y decide qué
-   vista o controlador las atiende, usando una tabla de rutas.
-   Cada ruta indica: tipo (view | controller), destino y si requiere sesión.
-   ========================================================================== */
 class FrontController {
     private string $route = '/';
 
     /** @return array<string, array> */
     private function routes(): array {
         return [
-            /* Públicas (vistas estáticas) */
             '/'                    => ['view', 'home', false],
             '/servicios'           => ['view', 'services', false],
             '/contacto'            => ['view', 'contact', false],
 
-            /* Autenticación */
             '/login'               => ['ControllerUser', 'login', false],
             '/registro'            => ['ControllerUser', 'register', false],
             '/logout'              => ['ControllerUser', 'logout', false],
 
-            /* Especialidades: listado público, administración con sesión */
             '/especialidades'      => ['ControllerSpecialty', 'main', false],
             '/especialidades/new'  => ['ControllerSpecialty', 'form', true],
             '/especialidades/edit' => ['ControllerSpecialty', 'form', true],
             '/especialidades/save' => ['ControllerSpecialty', 'saveAction', true],
             '/especialidades/delete' => ['ControllerSpecialty', 'delete', true],
 
-            /* Doctores: sección protegida (CRUD completo) */
             '/doctores'            => ['ControllerDoctor', 'main', true],
             '/doctores/new'        => ['ControllerDoctor', 'form', true],
             '/doctores/edit'       => ['ControllerDoctor', 'form', true],
             '/doctores/save'       => ['ControllerDoctor', 'saveAction', true],
             '/doctores/delete'     => ['ControllerDoctor', 'delete', true],
 
-            /* Gestión de usuarios: sección protegida (CRUD completo) */
             '/usuarios'            => ['ControllerUser', 'main', true],
             '/usuarios/new'        => ['ControllerUser', 'form', true],
             '/usuarios/edit'       => ['ControllerUser', 'form', true],
@@ -47,7 +37,6 @@ class FrontController {
         return $this->route;
     }
 
-    /** Obtiene la ruta solicitada quitando el prefijo de la carpeta y la query string. */
     private function resolveRoute(): string {
         $path = rawurldecode(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?? '/');
         foreach ([SCRIPT_DIR, BASE_URL] as $prefix) {

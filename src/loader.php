@@ -19,7 +19,7 @@ require_once ROOT_PATH . '/src/persistence/repository/RepositoryUser.php';
 require_once ROOT_PATH . '/src/persistence/repository/RepositorySpecialty.php';
 require_once ROOT_PATH . '/src/persistence/repository/RepositoryDoctor.php';
 
-/* Controladores */
+/* Controladores*/
 require_once ROOT_PATH . '/src/controller/Controller.php';
 require_once ROOT_PATH . '/src/controller/ControllerUser.php';
 require_once ROOT_PATH . '/src/controller/ControllerSpecialty.php';
