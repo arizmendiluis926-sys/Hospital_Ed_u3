@@ -1,0 +1,183 @@
+[2026-11-27 23:15:58] [INFO] Aplicación iniciada {"uri":"\/hospital_php\/hospital_php\/hospital\/"}
+[2026-11-27 23:16:02] [INFO] Aplicación iniciada {"uri":"\/hospital_php\/hospital_php\/hospital\/servicios"}
+[2026-11-27 23:16:04] [INFO] Aplicación iniciada {"uri":"\/hospital_php\/hospital_php\/hospital\/especialidades"}
+[2026-11-27 23:16:04] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:16:04] [ERROR] Error en query() {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","sql":"SELECT * FROM `especialidades` ORDER BY id"}
+[2026-11-27 23:16:04] [ERROR] Error en getAll {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","clase":"RepositorySpecialty"}
+[2026-11-27 23:16:06] [INFO] Aplicación iniciada {"uri":"\/hospital_php\/hospital_php\/hospital\/servicios"}
+[2026-11-27 23:16:09] [INFO] Aplicación iniciada {"uri":"\/hospital_php\/hospital_php\/hospital\/especialidades"}
+[2026-11-27 23:16:09] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:16:09] [ERROR] Error en query() {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","sql":"SELECT * FROM `especialidades` ORDER BY id"}
+[2026-11-27 23:16:09] [ERROR] Error en getAll {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","clase":"RepositorySpecialty"}
+[2026-11-27 23:16:12] [INFO] Aplicación iniciada {"uri":"\/hospital_php\/hospital_php\/hospital\/contacto"}
+[2026-11-27 23:16:13] [INFO] Aplicación iniciada {"uri":"\/hospital_php\/hospital_php\/hospital\/doctores"}
+[2026-11-27 23:16:13] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:16:13] [ERROR] Error en query() {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","sql":"SELECT * FROM `especialidades` ORDER BY id"}
+[2026-11-27 23:16:13] [ERROR] Error en getAll {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","clase":"RepositorySpecialty"}
+[2026-11-27 23:16:15] [INFO] Aplicación iniciada {"uri":"\/hospital_php\/hospital_php\/hospital\/especialidades"}
+[2026-11-27 23:16:15] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:16:15] [ERROR] Error en query() {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","sql":"SELECT * FROM `especialidades` ORDER BY id"}
+[2026-11-27 23:16:15] [ERROR] Error en getAll {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","clase":"RepositorySpecialty"}
+[2026-11-27 23:16:16] [INFO] Aplicación iniciada {"uri":"\/hospital_php\/hospital_php\/hospital\/doctores"}
+[2026-11-27 23:16:16] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:16:16] [ERROR] Error en query() {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","sql":"SELECT * FROM `especialidades` ORDER BY id"}
+[2026-11-27 23:16:16] [ERROR] Error en getAll {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","clase":"RepositorySpecialty"}
+[2026-11-27 23:16:17] [INFO] Aplicación iniciada {"uri":"\/hospital_php\/hospital_php\/hospital\/especialidades"}
+[2026-11-27 23:16:17] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:16:17] [ERROR] Error en query() {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","sql":"SELECT * FROM `especialidades` ORDER BY id"}
+[2026-11-27 23:16:17] [ERROR] Error en getAll {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","clase":"RepositorySpecialty"}
+[2026-11-27 23:16:18] [INFO] Aplicación iniciada {"uri":"\/hospital_php\/hospital_php\/hospital\/doctores"}
+[2026-11-27 23:16:18] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:16:18] [ERROR] Error en query() {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","sql":"SELECT * FROM `especialidades` ORDER BY id"}
+[2026-11-27 23:16:18] [ERROR] Error en getAll {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","clase":"RepositorySpecialty"}
+[2026-11-27 23:16:19] [INFO] Aplicación iniciada {"uri":"\/hospital_php\/hospital_php\/hospital\/contacto"}
+[2026-11-27 23:16:20] [INFO] Aplicación iniciada {"uri":"\/hospital_php\/hospital_php\/hospital\/especialidades"}
+[2026-11-27 23:16:20] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:16:20] [ERROR] Error en query() {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","sql":"SELECT * FROM `especialidades` ORDER BY id"}
+[2026-11-27 23:16:20] [ERROR] Error en getAll {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","clase":"RepositorySpecialty"}
+[2026-11-27 23:16:21] [INFO] Aplicación iniciada {"uri":"\/hospital_php\/hospital_php\/hospital\/servicios"}
+[2026-11-27 23:17:05] [INFO] Aplicación iniciada {"uri":"\/hospital_php\/hospital\/"}
+[2026-11-27 23:17:32] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
+[2026-11-27 23:18:13] [INFO] Aplicación iniciada {"uri":"\/hospital\/contacto"}
+[2026-11-27 23:18:15] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores"}
+[2026-11-27 23:18:15] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:18:15] [ERROR] Error en query() {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","sql":"SELECT * FROM `especialidades` ORDER BY id"}
+[2026-11-27 23:18:15] [ERROR] Error en getAll {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","clase":"RepositorySpecialty"}
+[2026-11-27 23:18:17] [INFO] Aplicación iniciada {"uri":"\/hospital\/especialidades"}
+[2026-11-27 23:18:17] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:18:17] [ERROR] Error en query() {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","sql":"SELECT * FROM `especialidades` ORDER BY id"}
+[2026-11-27 23:18:17] [ERROR] Error en getAll {"error":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'hospital.especialidades' doesn't exist","clase":"RepositorySpecialty"}
+[2026-11-27 23:18:28] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
+[2026-11-27 23:22:48] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
+[2026-11-27 23:22:50] [INFO] Aplicación iniciada {"uri":"\/hospital\/especialidades"}
+[2026-11-27 23:22:50] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:22:52] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores"}
+[2026-11-27 23:22:52] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:22:55] [INFO] Aplicación iniciada {"uri":"\/hospital\/servicios"}
+[2026-11-27 23:22:56] [INFO] Aplicación iniciada {"uri":"\/hospital\/especialidades"}
+[2026-11-27 23:22:56] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:23:08] [INFO] Aplicación iniciada {"uri":"\/hospital\/especialidades\/delete"}
+[2026-11-27 23:23:08] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:23:08] [ERROR] Error en execute() {"error":"SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`hospital`.`doctor`, CONSTRAINT `fk_doctor_specialty` FOREIGN KEY (`specialty_id`) REFERENCES `especialidades` (`id`) ON UPDATE CASCADE)","sql":"DELETE FROM `especialidades` WHERE id = :id"}
+[2026-11-27 23:23:08] [ERROR] Error en delete {"error":"SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`hospital`.`doctor`, CONSTRAINT `fk_doctor_specialty` FOREIGN KEY (`specialty_id`) REFERENCES `especialidades` (`id`) ON UPDATE CASCADE)","clase":"RepositorySpecialty"}
+[2026-11-27 23:23:08] [INFO] Aplicación iniciada {"uri":"\/hospital\/especialidades"}
+[2026-11-27 23:23:08] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:23:13] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores"}
+[2026-11-27 23:23:13] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:23:22] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores\/delete"}
+[2026-11-27 23:23:22] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:23:22] [INFO] Doctor eliminado {"usuario":0,"id":"2"}
+[2026-11-27 23:23:22] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores"}
+[2026-11-27 23:23:22] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:23:24] [INFO] Aplicación iniciada {"uri":"\/hospital\/especialidades"}
+[2026-11-27 23:23:24] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:23:27] [INFO] Aplicación iniciada {"uri":"\/hospital\/especialidades\/delete"}
+[2026-11-27 23:23:27] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:23:27] [INFO] Especialidad eliminada {"usuario":0,"id":"3"}
+[2026-11-27 23:23:27] [INFO] Aplicación iniciada {"uri":"\/hospital\/especialidades"}
+[2026-11-27 23:23:27] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:24:00] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores"}
+[2026-11-27 23:24:00] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:24:04] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores\/edit?id=1"}
+[2026-11-27 23:24:04] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:24:13] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores\/save"}
+[2026-11-27 23:24:13] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:24:13] [INFO] Doctor guardado {"usuario":0,"id":1}
+[2026-11-27 23:24:13] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores"}
+[2026-11-27 23:24:13] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:24:16] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores\/edit?id=1"}
+[2026-11-27 23:24:16] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:24:21] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores\/save"}
+[2026-11-27 23:24:21] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:24:21] [INFO] Doctor guardado {"usuario":0,"id":1}
+[2026-11-27 23:24:21] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores"}
+[2026-11-27 23:24:21] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:24:22] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores\/edit?id=3"}
+[2026-11-27 23:24:22] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:24:27] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores\/save"}
+[2026-11-27 23:24:27] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:24:27] [INFO] Doctor guardado {"usuario":0,"id":3}
+[2026-11-27 23:24:27] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores"}
+[2026-11-27 23:24:27] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:30:08] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
+[2026-11-27 23:31:44] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
+[2026-11-27 23:38:14] [INFO] Aplicación iniciada {"uri":"\/hospital\/especialidades"}
+[2026-11-27 23:38:14] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:38:15] [INFO] Aplicación iniciada {"uri":"\/hospital\/contacto"}
+[2026-11-27 23:38:17] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores"}
+[2026-11-27 23:38:17] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:38:19] [INFO] Aplicación iniciada {"uri":"\/hospital\/usuarios"}
+[2026-11-27 23:38:19] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:38:21] [INFO] Aplicación iniciada {"uri":"\/hospital\/servicios"}
+[2026-11-27 23:38:25] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
+[2026-11-27 23:53:15] [INFO] Aplicación iniciada {"uri":"\/hospital\/logout"}
+[2026-11-27 23:53:15] [INFO] Cierre de sesión {"id":0}
+[2026-11-27 23:53:15] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
+[2026-11-27 23:53:21] [INFO] Aplicación iniciada {"uri":"\/hospital\/login"}
+[2026-11-27 23:53:25] [INFO] Aplicación iniciada {"uri":"\/hospital\/login"}
+[2026-11-27 23:53:25] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:53:25] [INFO] Intento de login fallido {"email":"arizmendi@gmail.com"}
+[2026-11-27 23:53:33] [INFO] Aplicación iniciada {"uri":"\/hospital\/login"}
+[2026-11-27 23:53:33] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:53:33] [INFO] Intento de login fallido {"email":"arizmendi@gmail.com"}
+[2026-11-27 23:55:19] [INFO] Aplicación iniciada {"uri":"\/hospital\/login"}
+[2026-11-27 23:55:19] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:55:19] [INFO] Inicio de sesión {"id":1}
+[2026-11-27 23:55:19] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
+[2026-11-27 23:56:06] [INFO] Aplicación iniciada {"uri":"\/hospital\/logout"}
+[2026-11-27 23:56:06] [INFO] Cierre de sesión {"id":1}
+[2026-11-27 23:56:06] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
+[2026-11-27 23:56:08] [INFO] Aplicación iniciada {"uri":"\/hospital\/registro"}
+[2026-11-27 23:56:35] [INFO] Aplicación iniciada {"uri":"\/hospital\/registro"}
+[2026-11-27 23:56:35] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:56:35] [INFO] Usuario registrado {"email":"arizmendiluis926@gmail.com"}
+[2026-11-27 23:56:35] [INFO] Aplicación iniciada {"uri":"\/hospital\/login"}
+[2026-11-27 23:57:05] [INFO] Aplicación iniciada {"uri":"\/hospital\/login"}
+[2026-11-27 23:57:05] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:57:05] [INFO] Inicio de sesión {"id":2}
+[2026-11-27 23:57:05] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
+[2026-11-27 23:57:17] [INFO] Aplicación iniciada {"uri":"\/hospital\/logout"}
+[2026-11-27 23:57:17] [INFO] Cierre de sesión {"id":2}
+[2026-11-27 23:57:17] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
+[2026-11-27 23:57:18] [INFO] Aplicación iniciada {"uri":"\/hospital\/registro"}
+[2026-11-27 23:57:20] [INFO] Aplicación iniciada {"uri":"\/hospital\/login"}
+[2026-11-27 23:57:47] [INFO] Aplicación iniciada {"uri":"\/hospital\/login"}
+[2026-11-27 23:57:47] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:57:47] [INFO] Inicio de sesión {"id":2}
+[2026-11-27 23:57:47] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
+[2026-11-27 23:58:04] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores"}
+[2026-11-27 23:58:04] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:58:06] [INFO] Aplicación iniciada {"uri":"\/hospital\/especialidades"}
+[2026-11-27 23:58:06] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:58:15] [INFO] Aplicación iniciada {"uri":"\/hospital\/especialidades\/edit?id=1"}
+[2026-11-27 23:58:15] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-27 23:58:19] [INFO] Aplicación iniciada {"uri":"\/hospital\/especialidades"}
+[2026-11-27 23:58:19] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-28 00:27:58] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
+[2026-11-28 00:28:06] [INFO] Aplicación iniciada {"uri":"\/hospital\/servicios"}
+[2026-11-28 00:28:07] [INFO] Aplicación iniciada {"uri":"\/hospital\/especialidades"}
+[2026-11-28 00:28:07] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-28 00:28:12] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores"}
+[2026-11-28 00:28:12] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-28 00:28:17] [INFO] Aplicación iniciada {"uri":"\/hospital\/contacto"}
+[2026-11-28 00:28:19] [INFO] Aplicación iniciada {"uri":"\/hospital\/usuarios"}
+[2026-11-28 00:28:19] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-28 00:28:23] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
+[2026-11-28 00:28:50] [INFO] Aplicación iniciada {"uri":"\/hospital\/servicios"}
+[2026-11-28 00:28:51] [INFO] Aplicación iniciada {"uri":"\/hospital\/especialidades"}
+[2026-11-28 00:28:51] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-28 00:28:52] [INFO] Aplicación iniciada {"uri":"\/hospital\/contacto"}
+[2026-11-28 00:28:54] [INFO] Aplicación iniciada {"uri":"\/hospital\/doctores"}
+[2026-11-28 00:28:54] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-28 00:28:57] [INFO] Aplicación iniciada {"uri":"\/hospital\/especialidades"}
+[2026-11-28 00:28:57] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-28 00:28:59] [INFO] Aplicación iniciada {"uri":"\/hospital\/servicios"}
+[2026-11-28 00:29:01] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
+[2026-11-28 03:46:50] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
+[2026-11-28 03:46:59] [INFO] Aplicación iniciada {"uri":"\/hospital\/servicios"}
+[2026-11-28 03:47:01] [INFO] Aplicación iniciada {"uri":"\/hospital\/especialidades"}
+[2026-11-28 03:47:01] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-28 03:47:11] [INFO] Aplicación iniciada {"uri":"\/hospital\/especialidades\/edit?id=2"}
+[2026-11-28 03:47:11] [INFO] Conexión a la base de datos establecida {"clase":"MyConnection"}
+[2026-11-28 03:51:34] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
+[2026-11-28 06:46:38] [INFO] Aplicación iniciada {"uri":"\/hospital\/"}
