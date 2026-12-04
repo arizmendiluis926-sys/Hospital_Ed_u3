@@ -2,6 +2,8 @@
 class MyConnection {
     private ?PDO $pdo = null;
     private array $config;
+    private string $user = 'Arizmendi';
+    private string $password = '12345';
     private static ?MyConnection $instance = null;
 
     public static function getInstance(): self {
@@ -13,6 +15,8 @@ class MyConnection {
 
     private function __construct() {
         $this->config = require ROOT_PATH . '/config/database.php';
+        $this->user = $this->config['user'] ?? $this->user;
+        $this->password = $this->config['password'] ?? $this->password;
     }
 
     public function connect(): PDO {
@@ -20,7 +24,7 @@ class MyConnection {
             $c = $this->config;
             $dsn = "mysql:host={$c['host']};port={$c['port']};dbname={$c['database']};charset=utf8mb4";
             try {
-                $this->pdo = new PDO($dsn, $c['user'], $c['password'], [
+                $this->pdo = new PDO($dsn, $this->user, $this->password, [
                     PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
                     PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
                     PDO::ATTR_EMULATE_PREPARES   => false,
