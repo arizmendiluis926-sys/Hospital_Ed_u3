@@ -35,7 +35,7 @@ class MyConnection {
                     "error" => $ex->getMessage(), "clase" => get_class($this)
                 ]);
                 http_response_code(500);
-                die("No se pudo conectar con la base de datos. Revisa config/database.php y logs/app.log");
+                die("No se pudo conectar con la base de datos. Revisa la base de datos y logs/app.log");
             }
         }
         return $this->pdo;
